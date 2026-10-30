@@ -25,10 +25,11 @@ computed on the phone rather than fetched from an API.
 
 - **Exercise library** — 1,500 exercises, browsable by muscle group.
 - **Plan builder** — multi-day programs you arrange by drag-and-drop, days and exercises alike.
-- **Set logging** — built for the gym floor: a few taps per set, a rest timer between them.
+- **Set logging** — built for the gym floor: a few taps per set, a rest timer between them, and the
+  next weight and reps prefilled from your own sets.
 - **Progress** — estimated one-rep max, volume and personal records, computed on the device.
-- **Insights** — coaching findings computed from your own history — plateaus, readiness to progress,
-  volume balance across muscles — each one showing the sets it comes from.
+- **Insights** — coaching findings computed from your own history — plateaus, volume balance across
+  muscles — each one showing the sets it comes from.
 - **Offline-first** — every feature works with no signal; sync happens in the background when a
   connection returns.
 
